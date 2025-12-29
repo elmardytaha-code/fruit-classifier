@@ -1,0 +1,235 @@
+{
+  "ecole": {
+    "nom": "EMSI - École Marocaine des Sciences de l'Ingénieur",
+    "slogan": "La Grande École des Sciences de l'Ingénieur",
+    "description": "École d'Ingénieur Privée N°1 au Maroc, reconnue par l'État",
+    "site_web": "www.emsi.ma",
+    "annee_creation": 1986,
+    "nombre_campus": 19,
+    "nombre_laureats": "Plus de 15000 ingénieurs diplômés"
+  },
+  "filieres": [
+    {
+      "nom": "Ingénierie Informatique et Réseaux",
+      "code": "IIR",
+      "duree": "5 ans",
+      "description": "Formation complète en développement logiciel, bases de données, intelligence artificielle et réseaux",
+      "debouches": ["Développeur Full Stack", "Ingénieur DevOps", "Data Engineer", "Architecte Cloud", "Chef de projet IT"]
+    },
+    {
+      "nom": "Ingénierie Réseaux et Télécommunications",
+      "code": "IRT",
+      "duree": "5 ans",
+      "description": "Spécialisation en réseaux, télécoms, cybersécurité et systèmes embarqués",
+      "debouches": ["Ingénieur Réseaux", "Expert Cybersécurité", "Ingénieur Télécoms", "Administrateur Systèmes"]
+    },
+    {
+      "nom": "Génie Civil",
+      "code": "GC",
+      "duree": "5 ans",
+      "description": "Formation en construction, BTP, structures et gestion de projets",
+      "debouches": ["Ingénieur BTP", "Chef de chantier", "Ingénieur Structure", "Conducteur de travaux"]
+    },
+    {
+      "nom": "Génie Industriel et Logistique",
+      "code": "GIL",
+      "duree": "5 ans",
+      "description": "Management de la production, supply chain et optimisation industrielle",
+      "debouches": ["Ingénieur Méthodes", "Responsable Logistique", "Ingénieur Qualité", "Supply Chain Manager"]
+    },
+    {
+      "nom": "Ingénierie Financière",
+      "code": "IF",
+      "duree": "5 ans",
+      "description": "Finance quantitative, gestion des risques et analyse financière",
+      "debouches": ["Analyste Financier", "Risk Manager", "Trader", "Ingénieur Financier"]
+    },
+    {
+      "nom": "Génie Électrique et Énergies Renouvelables",
+      "code": "GEER",
+      "duree": "5 ans",
+      "description": "Électrotechnique, automatisme et énergies renouvelables",
+      "debouches": ["Ingénieur Électricien", "Chef de projet Énergies Renouvelables", "Ingénieur Automaticien"]
+    }
+  ],
+  "frais_scolarite": {
+    "description": "Les frais de scolarité varient selon le cycle et la filière",
+    "cycle_preparatoire": {
+      "duree": "2 ans (1ère et 2ème année)",
+      "frais_annuels": "45 000 DH/an",
+      "frais_inscription": "5 000 DH (une seule fois)"
+    },
+    "cycle_ingenieur": {
+      "duree": "3 ans (3ème, 4ème et 5ème année)",
+      "frais_annuels": "50 000 DH/an",
+      "frais_inscription": "Inclus"
+    },
+    "modalites_paiement": [
+      "Paiement annuel avec 5% de réduction",
+      "Paiement semestriel (2 tranches)",
+      "Paiement trimestriel (3 tranches)",
+      "Facilités de paiement disponibles"
+    ],
+    "bourses": "Des bourses d'excellence sont disponibles pour les meilleurs étudiants"
+  },
+  "admission": {
+    "conditions": {
+      "bac_requis": ["Bac Sciences Maths", "Bac Sciences Physiques", "Bac Sciences Économiques (pour IF)"],
+      "note_minimale": "12/20 au Baccalauréat",
+      "age_limite": "Moins de 24 ans pour le cycle préparatoire"
+    },
+    "processus": [
+      "1. Pré-inscription en ligne sur www.emsi.ma",
+      "2. Dépôt du dossier de candidature",
+      "3. Étude du dossier par la commission",
+      "4. Convocation pour test écrit et entretien",
+      "5. Résultats et confirmation d'inscription",
+      "6. Paiement des frais et finalisation"
+    ],
+    "documents_requis": [
+      "Copie certifiée du Baccalauréat",
+      "Relevés de notes des 2 dernières années",
+      "Copie de la CIN",
+      "4 photos d'identité",
+      "Certificat médical",
+      "Formulaire de candidature rempli"
+    ],
+    "passerelles": {
+      "description": "Admission possible en 2ème ou 3ème année",
+      "profils_acceptes": ["DEUG", "DUT", "BTS", "Licence", "Classes Préparatoires"],
+      "conditions": "Étude de dossier + entretien"
+    }
+  },
+  "calendrier_academique": {
+    "annee_2024_2025": {
+      "rentree": "Septembre 2024",
+      "semestre_1": {
+        "debut": "Septembre 2024",
+        "fin_cours": "Janvier 2025",
+        "examens": "Janvier 2025"
+      },
+      "semestre_2": {
+        "debut": "Février 2025",
+        "fin_cours": "Juin 2025",
+        "examens": "Juin 2025"
+      },
+      "vacances": {
+        "toussaint": "Fin Octobre (1 semaine)",
+        "hiver": "Fin Décembre - Début Janvier (2 semaines)",
+        "printemps": "Fin Mars - Début Avril (2 semaines)",
+        "ete": "Juillet - Août"
+      },
+      "stages": {
+        "stage_1ere_annee": "Juillet (1 mois) - Stage découverte",
+        "stage_2eme_annee": "Juillet-Août (2 mois) - Stage technique",
+        "stage_4eme_annee": "Juillet-Août (2 mois) - Stage ingénieur",
+        "pfe": "5ème année - Projet de Fin d'Études (6 mois)"
+      }
+    }
+  },
+  "campus": [
+    {
+      "ville": "Casablanca",
+      "sites": [
+        {"nom": "217 Bd Bir Anzaran", "tel": "0522 99 23 23", "email": "info.casa@emsi.ma"},
+        {"nom": "Centre 1 - 105 rue Al Bakri", "tel": "0522 54 31 70", "email": "info.casa@emsi.ma"},
+        {"nom": "Centre 2 - 135 rue Al Bakri", "tel": "0522 30 49 38", "email": "info.casa@emsi.ma"},
+        {"nom": "Les Orangers - Lot Al Khawarismi", "tel": "0522 89 42 87", "email": "info.casa@emsi.ma"},
+        {"nom": "Roudani - 380 Bd Brahim Roudani", "tel": "0522 64 66 00", "email": "info.casa@emsi.ma"},
+        {"nom": "Moulay Youssef - 7 Abou Youssef El Kindi", "tel": "0522 64 65 66", "email": "info.casa@emsi.ma"},
+        {"nom": "Anfa - Angle Bd Aéropostale et Oued Oum Rabia", "tel": "06 66 88 35 38", "email": "info.casa@emsi.ma"}
+      ]
+    },
+    {
+      "ville": "Rabat",
+      "sites": [
+        {"nom": "Agdal 1 - Imm 52, Av. Omar Ben Khattab", "tel": "0537 77 72 77", "email": "info.rabat@emsi.ma"},
+        {"nom": "Agdal 2", "tel": "0537 77 74 77", "email": "info.rabat@emsi.ma"},
+        {"nom": "Souissi - Angle rues Zerhoun, Ejoukak", "tel": "0537 75 57 58", "email": "info.rabat@emsi.ma"},
+        {"nom": "Centre 1 - 49 rue Patrice Lumumba", "tel": "0537 76 40 50", "email": "info.rabat@emsi.ma"},
+        {"nom": "Centre 2 - Rue Moulay Abdalhafid, Hassan", "tel": "0537 66 10 20", "email": "info.rabat@emsi.ma"},
+        {"nom": "Bouregreg - 13 bis rue Abdelmoumen", "tel": "0537 26 36 36", "email": "info.rabat@emsi.ma"},
+        {"nom": "Hassan - Angle Av. Abou Inane et rue Rifai", "tel": "0537 66 58 58", "email": "info.rabat@emsi.ma"}
+      ]
+    },
+    {
+      "ville": "Marrakech",
+      "sites": [
+        {"nom": "Centre - 05 Lot Bouizgaren, Route de Safi", "tel": "0524 42 22 22", "email": "info.marrakech@emsi.ma"},
+        {"nom": "Gueliz - Angle Av. Hassan 2 et rue Yougoslavie", "tel": "0524 42 36 73", "email": "info.marrakech@emsi.ma"}
+      ]
+    },
+    {
+      "ville": "Tanger",
+      "sites": [
+        {"nom": "Angle rue Omar Ibn Abdelaziz & Sejelmassa", "tel": "0539 94 03 08", "email": "info.tanger@emsi.ma"}
+      ]
+    },
+    {
+      "ville": "Fès",
+      "sites": [
+        {"nom": "5 Av. Lalla Aicha, Champs de Course", "tel": "0535 97 55 55", "email": "info.fes@emsi.ma"}
+      ]
+    }
+  ],
+  "infrastructures": {
+    "laboratoires": [
+      {"nom": "FabLab", "description": "Fabrication Laboratory - Prototypage et impression 3D"},
+      {"nom": "XR Center", "description": "Réalité Virtuelle et Augmentée"},
+      {"nom": "3DS Center", "description": "Conception 3D et simulation"},
+      {"nom": "IoT Lab", "description": "Internet des Objets et objets connectés"},
+      {"nom": "Smart Grids", "description": "Réseaux électriques intelligents"},
+      {"nom": "Laboratoire Systèmes Embarqués", "description": "Développement embarqué et robotique"},
+      {"nom": "Laboratoire de Recherche", "description": "Recherche appliquée et innovation"}
+    ],
+    "equipements": [
+      "Salles informatiques équipées",
+      "Bibliothèque et médiathèque",
+      "Amphithéâtres modernes",
+      "Espaces de coworking",
+      "Cafétéria"
+    ]
+  },
+  "vie_etudiante": {
+    "clubs": [
+      "Club Informatique",
+      "Club Robotique",
+      "Club Entrepreneuriat",
+      "Club Sports",
+      "Club Culture et Arts",
+      "Club Débat"
+    ],
+    "activites": [
+      "Hackathons et compétitions",
+      "Conférences et séminaires",
+      "Journées d'intégration",
+      "Activités sportives",
+      "Événements culturels",
+      "Projets entrepreneuriaux"
+    ],
+    "partenariats": [
+      "Université Côte d'Azur (France)",
+      "Échanges internationaux",
+      "Partenariats avec entreprises IT leaders",
+      "Stages garantis"
+    ]
+  },
+  "faq": [
+    {
+      "question": "L'EMSI est-elle reconnue par l'État ?",
+      "reponse": "Oui, l'EMSI est une école d'ingénieurs privée reconnue par l'État marocain. Le diplôme d'ingénieur EMSI est accrédité et reconnu."
+    },
+    {
+      "question": "Quelle est la durée des études ?",
+      "reponse": "La formation d'ingénieur dure 5 ans : 2 ans de cycle préparatoire + 3 ans de cycle ingénieur."
+    },
+    {
+      "question": "Y a-t-il des possibilités de stage à l'étranger ?",
+      "reponse": "Oui, grâce aux partenariats internationaux, notamment avec l'Université Côte d'Azur en France, les étudiants peuvent effectuer des stages ou des semestres d'échange à l'étranger."
+    },
+    {
+      "question": "Comment contacter l'EMSI ?",
+      "reponse": "Visitez www.emsi.ma ou contactez le campus le plus proche. Chaque ville dispose de plusieurs campus avec des numéros dédiés."
+    }
+  ]
+}

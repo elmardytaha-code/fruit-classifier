@@ -1,0 +1,22 @@
+[debug] [2025-12-12T10:52:59.511Z] ----------------------------------------------------------------------
+[debug] [2025-12-12T10:52:59.516Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js projects:create sdvCopy-Item --json
+[debug] [2025-12-12T10:52:59.516Z] CLI Version:   14.26.0
+[debug] [2025-12-12T10:52:59.517Z] Platform:      win32
+[debug] [2025-12-12T10:52:59.517Z] Node Version:  v20.19.5
+[debug] [2025-12-12T10:52:59.517Z] Time:          Fri Dec 12 2025 11:52:59 GMT+0100 (UTC+01:00)
+[debug] [2025-12-12T10:52:59.517Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-12-12T10:52:59.527Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-12T10:52:59.528Z] > authorizing via signed-in user (elmardytaha@gmail.com)
+[debug] [2025-12-12T10:52:59.535Z] Checked if tokens are valid: true, expires at: 1765540007530
+[debug] [2025-12-12T10:52:59.536Z] Checked if tokens are valid: true, expires at: 1765540007530
+[debug] [2025-12-12T10:52:59.538Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2025-12-12T10:52:59.538Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"sdvCopy-Item","name":"sdvCopy-Item"}
+[debug] [2025-12-12T10:53:00.413Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 400
+[debug] [2025-12-12T10:53:00.414Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"error":{"code":400,"message":"field [project_id] has issue [project_id contains invalid characters]","status":"INVALID_ARGUMENT","details":[{"@type":"type.googleapis.com/google.rpc.BadRequest","fieldViolations":[{"field":"project_id","description":"project_id contains invalid characters"}]},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"url":"https://cloud.google.com/resource-manager/reference/rest/v1/projects"}]}]}}
+[debug] [2025-12-12T10:53:00.643Z] FirebaseError: Request to https://cloudresourcemanager.googleapis.com/v1/projects had HTTP Error: 400, field [project_id] has issue [project_id contains invalid characters]
+    at responseToError (C:\Users\hp\AppData\Local\nvm\v20.19.5\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\hp\AppData\Local\nvm\v20.19.5\node_modules\firebase-tools\lib\apiv2.js:322:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+[error] 
+[error] Error: Failed to create project. See firebase-debug.log for more info.
